@@ -29,9 +29,7 @@ dependencies {
     }
 
     compileOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
-    runtimeOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
     compileOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
-    runtimeOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
     testImplementation "org.junit.jupiter:junit-jupiter:5.11.4"
     testRuntimeOnly "org.junit.platform:junit-platform-launcher"
 }
@@ -101,19 +99,25 @@ afterEvaluate {
                     println "[AUTO-ARCHIVE] Successfully copied ${jarFile.name} to central Archive directory: ${archiveDir.canonicalPath}"
 
                     // 2. Modrinth Profile Sync
-                    def profileDir = file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3ish/mods")
-                    if (profileDir.exists()) {
-                        profileDir.listFiles().each { file ->
-                            if (file.name.startsWith(project.archives_base_name) && file.name.endsWith(".jar") && !file.name.equals(jarFile.name)) {
-                                file.delete()
-                                println "[MODRINTH-SYNC] Purged old version from launcher profile: ${file.name}"
+                    def profilePaths = [
+                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.3/mods",
+                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3/mods"
+                    ]
+                    profilePaths.each { p ->
+                        def profileDir = file(p)
+                        if (profileDir.exists()) {
+                            profileDir.listFiles().each { file ->
+                                if (file.name.startsWith(project.archives_base_name) && file.name.endsWith(".jar") && !file.name.equals(jarFile.name)) {
+                                    file.delete()
+                                    println "[MODRINTH-SYNC] Purged old version from launcher profile: ${file.name}"
+                                }
                             }
+                            copy {
+                                from jarFile
+                                into profileDir
+                            }
+                            println "[MODRINTH-SYNC] Deployed ${jarFile.name} to ${profileDir.absolutePath}"
                         }
-                        copy {
-                            from jarFile
-                            into profileDir
-                        }
-                        println "[MODRINTH-SYNC] Deployed ${jarFile.name} to ${profileDir.absolutePath}"
                     }
 
                     // 3. Central Release Hub Archives Sync
