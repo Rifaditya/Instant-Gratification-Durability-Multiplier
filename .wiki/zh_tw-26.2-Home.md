@@ -19,7 +19,7 @@
 | **DasikLibrary** | `1.8.28` | 共享基础架構核心庫 |
 | **已注册游戏規則** | **73 項靜態規則** + 動態模組規則 | 24 个百分比、24 个上帝模式、24 个單次使用、1 个提示框 |
 | **Mixin 注入目標** | 3 个目標類 | `ItemStack`, `GameRules` |
-| **作者与開源協议** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
+| **作者與授權協議** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 
