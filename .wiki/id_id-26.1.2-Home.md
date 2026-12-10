@@ -19,7 +19,7 @@ Selamat datang di dokumentasi resmi **Durability Multiplier** untuk **Minecraft 
 | **DasikLibrary** | `1.8.28` | Inti arsitektur bersama |
 | **GameRules Terdaftar** | **73 Aturan Statis** + Aturan Mod Dinamis | 24 Persentase, 24 Kebal, 24 Sekali Pakai, 1 Tooltip |
 | **Titik Injeksi Mixin** | 3 Kelas Target | `ItemStack`, `GameRules` |
-| **Penulis & Lisensi** | **Dasik (Rifaditya)** / GPL-3.0-or-later | Modifikasi sumber terbuka |
+| **Penulis & Lisensi** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 
