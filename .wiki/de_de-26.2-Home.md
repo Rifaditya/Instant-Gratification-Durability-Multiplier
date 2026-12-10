@@ -19,7 +19,7 @@ Willkommen in der dedizierten Dokumentation für **Durability Multiplier** auf *
 | **DasikLibrary** | `1.8.28` | Gemeinsamer Architekturkern |
 | **Registrierte GameRules** | **73 statische Regeln** + dynamische Mod-Regeln | 24 Prozente, 24 Unendlich, 24 Einmal-Gebrauch, 1 Tooltip |
 | **Mixin-Injektionspunkte** | 3 Zielklassen | `ItemStack`, `GameRules` |
-| **Autor & Lizenz** | **Dasik (Rifaditya)** / GPL-3.0-or-later | Open-Source-Modifikation |
+| **Autor & Lizenz** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 

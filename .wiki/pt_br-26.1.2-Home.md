@@ -19,7 +19,7 @@ Bem-vindo à documentação dedicada do **Durability Multiplier** para **Minecra
 | **DasikLibrary** | `1.8.28` | Núcleo de arquitetura compartilhada |
 | **GameRules Registradas** | **73 Regras Estáticas** + Regras Dinâmicas | 24 Porcentagens, 24 Infinitos, 24 Uso Único, 1 Dica |
 | **Pontos de Injeção de Mixin** | 3 Classes Alvo | `ItemStack`, `GameRules` |
-| **Autor e Licença** | **Dasik (Rifaditya)** / GPL-3.0-or-later | Modificação de código aberto |
+| **Autor e Licença** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 

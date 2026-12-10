@@ -19,7 +19,7 @@
 | **DasikLibrary** | `1.8.28` | 공유 아키텍처 코어 |
 | **등록된 게임 규칙** | **정적 규칙 73개** + 동적 모드 규칙 | 퍼센트 24개, 무한 24개, 1회용 24개, 툴팁 1개 |
 | **Mixin 주입 지점** | 3개 대상 클래스 | `ItemStack`, `GameRules` |
-| **제작자 및 라이선스** | **Dasik (Rifaditya)** / GPL-3.0-or-later | 오픈소스 모드 |
+| **제작자 및 라이선스** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 

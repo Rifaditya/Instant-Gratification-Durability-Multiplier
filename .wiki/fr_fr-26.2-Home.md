@@ -19,7 +19,7 @@ Bienvenue dans la documentation dédiée de **Durability Multiplier** pour **Min
 | **DasikLibrary** | `1.8.28` | Cœur d'architecture partagé |
 | **GameRules enregistrées** | **73 règles statiques** + règles dynamiques | 24 pourcentages, 24 infinis, 24 usages uniques, 1 infobulle |
 | **Points d'injection Mixin** | 3 classes cibles | `ItemStack`, `GameRules` |
-| **Auteur & Licence** | **Dasik (Rifaditya)** / GPL-3.0-or-later | Modification open source |
+| **Auteur & Licence** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 

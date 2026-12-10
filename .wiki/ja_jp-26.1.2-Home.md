@@ -19,7 +19,7 @@
 | **DasikLibrary** | `1.8.28` | 共通コアライブラリ |
 | **登録ゲームルール** | **73個の静的ルール** + 動的Modルール | 24個の倍率、24個の無限、24個の使い捨て、1個のツールチップ |
 | **Mixin注入ポイント** | 3つの対象クラス | `ItemStack`, `GameRules` |
-| **作者 & ライセンス** | **Dasik (Rifaditya)** / GPL-3.0-or-later | オープンソースMod |
+| **作者 & ライセンス** | **Dasik (Rifaditya)** / DSRL v1.0 |  Source-on-Request (DSRL v1.0) |
 
 ---
 
