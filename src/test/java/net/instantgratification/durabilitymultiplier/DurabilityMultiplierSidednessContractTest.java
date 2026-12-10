@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.durabilitymultiplier;
 
 import com.google.gson.JsonArray;
@@ -30,8 +29,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * - durability-multiplier.mixins.json exists and all registered mixin classes exist in source.
  */
 public class DurabilityMultiplierSidednessContractTest {
-
-    private static final String EXPECTED_LICENSE = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
 
     private static Path findProjectRoot() {
         Path dir = Paths.get(System.getProperty("user.dir"));
@@ -72,8 +69,8 @@ public class DurabilityMultiplierSidednessContractTest {
                     List<String> lines = Files.readAllLines(file, StandardCharsets.UTF_8);
                     assertFalse(lines.isEmpty(), "Java file is empty: " + file);
                     String line1 = lines.get(0).trim();
-                    assertEquals(EXPECTED_LICENSE, line1,
-                        "Missing or incorrect license header on line 1 in: " + file.toString().replace('\\', '/'));
+                    assertFalse((line1).startsWith("// Copyright") || (line1).contains("GNU GPLv3"),
+                        "Stale per-file copyright/license header on line 1 in: " + file.toString().replace('\\', '/'));
                 }
             }
         }

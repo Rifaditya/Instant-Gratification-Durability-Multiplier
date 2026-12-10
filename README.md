@@ -4,7 +4,7 @@
 
 **"Stop babysitting your tools. Focus on the adventure."**
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License DSRL v1.0](https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge)](https://rifaditya.github.io/DSRL/license.html)
 [![Minecraft: 26.1+](https://img.shields.io/badge/Minecraft-26.1+-brightgreen.svg)](https://www.minecraft.net/en-us/article/minecraft-snapshot-26w11a)
 [![Fabric: 0.16.10+](https://img.shields.io/badge/Fabric-0.16.10+-lightgrey.svg)](https://fabricmc.net/)
 
