@@ -60,9 +60,9 @@ All settings are **Server-Side GameRules**. Change them via `/gamerule ig:` or t
 
 ## 💖 Support the Project
 
-Keeping this mod open-source, up-to-date, and completely free takes a massive amount of time and dedication. If you like the mod, please support me! Even if you build and use the latest code straight from this repository, downloading the mod on Modrinth or CurseForge generates crucial support that keeps this project alive.
+Keeping this mod source-available, up-to-date, and completely free takes a massive amount of time and dedication. If you like the mod, please support me! Even if you build and use the latest code straight from this repository, downloading the mod on Modrinth or CurseForge generates crucial support that keeps this project alive.
 
-You can also donate directly to help cover hosting and development costs. Every single download, share, and donation really helps me keep this mod open-source and active!
+You can also donate directly to help cover hosting and development costs. Every single download, share, and donation really helps me keep this mod source-available and active!
 
 *   **Download on Modrinth**: [Modrinth Page](https://modrinth.com/mod/instant-gratification-durability-multiplier)
 *   **Download on CurseForge**: [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/instant-gratification-durability-multiplier)
