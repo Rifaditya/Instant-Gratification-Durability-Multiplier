@@ -1,10 +1,11 @@
 package net.instantgratification.durabilitymultiplier;
 
-import com.mojang.brigadier.arguments.BoolArgumentType;
-import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.serialization.Codec;
 import net.instantgratification.durabilitymultiplier.registry.DurabilityRules;
 import net.minecraft.SharedConstants;
+import net.minecraft.advancements.predicates.MinMaxBounds;
+import net.minecraft.commands.arguments.BooleanArgument;
+import net.minecraft.commands.arguments.IntegerArgument;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.Bootstrap;
@@ -41,8 +42,8 @@ public class DurabilityMultiplierCommandTest {
         }
         var cat = DurabilityRules.DURABILITY_MULTIPLIER;
         var intCodec = Codec.intRange(-1, Integer.MAX_VALUE);
-        var intArg = IntegerArgumentType.integer(-1, Integer.MAX_VALUE);
-        var boolArg = BoolArgumentType.bool();
+        var intArg = new IntegerArgument(MinMaxBounds.Bounds.between(-1, Integer.MAX_VALUE));
+        var boolArg = BooleanArgument.INSTANCE;
         var flags = FeatureFlagSet.of();
 
         DurabilityRules.DM_PERCENT_GLOBAL = new GameRule<>(cat, GameRuleType.INT, intArg, GameRuleTypeVisitor::visitInteger, intCodec, i -> i, 100, flags);

@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.15.2'
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
     id 'maven-publish'
 }
 
@@ -24,7 +24,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
-    implementation("net.dasik.social:dasik-library:${project.dasik_library_version}") {
+    implementation("net.dasik.social:dasik-library-fabric:${project.dasik_library_version}:fabric") {
         exclude group: "net.fabricmc.fabric-api"
     }
 
@@ -51,9 +51,6 @@ processResources {
 }
 
 loom {
-    mixin {
-        defaultRefmapName = "durability-multiplier-refmap.json"
-    }
 }
 
 java {
@@ -69,6 +66,13 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 jar {
+    manifest {
+        attributes(
+            'License': 'DSRL v1.0',
+            'Implementation-License': 'DSRL-1.0',
+            'License-URL': 'https://github.com/Rifaditya/dasik-license/blob/main/DSRL-1.0.md'
+        )
+    }
     from("LICENSE") {
         rename { "${it}_${project.archives_base_name}" }
     }
@@ -87,8 +91,8 @@ afterEvaluate {
                     jarFile = file("build/libs/${project.archives_base_name}-${project.mod_version}.jar")
                 }
                 if (jarFile.exists()) {
-                    // 1. Central Outer Archive (MC 26.3)
-                    def archiveDir = file("../../Archive Jar of all versions/MC 26.3")
+                    // 1. Central Outer Archive (MC 26.4.1)
+                    def archiveDir = file("../../Archive Jar of all versions/MC 26.4.1")
                     if (!archiveDir.exists()) {
                         archiveDir.mkdirs()
                     }
@@ -100,8 +104,8 @@ afterEvaluate {
 
                     // 2. Modrinth Profile Sync
                     def profilePaths = [
-                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.3/mods",
-                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3/mods"
+                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.4.1/mods",
+                        "C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.4.1/mods"
                     ]
                     profilePaths.each { p ->
                         def profileDir = file(p)

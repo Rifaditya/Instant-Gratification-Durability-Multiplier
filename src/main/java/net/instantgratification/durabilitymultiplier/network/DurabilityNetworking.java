@@ -26,6 +26,9 @@ public final class DurabilityNetworking {
 
     /** Build and send the current GameRule snapshot to a single player. */
     public static void syncToPlayer(ServerPlayer player) {
+        if (!ServerPlayNetworking.canSend(player, DurabilityPayload.TYPE)) {
+            return;
+        }
         ServerLevel level = player.level();
         DurabilityPayload payload = new DurabilityPayload(
                 DurabilityRules.getInt(level, DurabilityRules.DM_PERCENT_GLOBAL),

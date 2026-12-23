@@ -1,9 +1,8 @@
-# 📋 Durability Multiplier Release Queue & Backlog
+# Release Queue — Durability Multiplier (`MC 26.4.1`)
 
-This file tracks which built versions (from the central archive folder "E:\Minecraft Project\Instant Gratification Collection\Durability Multiplier\Archive Jar of all versions") have been manually uploaded to Modrinth/CurseForge.
-Open this file in your editor and change `[ ]` to `[x]` when you publish a version.
+- **Target Anchor**: `MC 26.4.1` (`>=26.4- <26.5-`)
+- **Modrinth ID**: `vLdIEU16` | **CurseForge ID**: `1462821`
 
-## 🚀 Published & Backlog Queue
+## Queued Releases
 
-- [x] **`1.2.15+26.3`** (2026-09-05) - Migrated configuration GUI from Cloth Config to YetAnotherConfigLib v3 (YACL). Injected top-pinned Ko-fi creator support button. Aligned toolchain to DasikLibrary v1.8.38.
-- [x] **`1.2.16+26.3`** (2026-09-05) - - **Multi-Category Ko-fi Support & Config UI Polish**: Added Ko-fi creator support button across all 5 configuration category tabs (Percentages, God Mode, Single-Use, General, and Modded Items) and reframed config notice descriptions.
+- [ ] **1.2.20+26.4.1** - **MC 26.4.1 Anchor 7 Port:** Migrated test GameRule arguments to `BooleanArgument`/`IntegerArgument`, updated `fabric.mod.json` to `>=26.4- <26.5-` and `DSRL-1.0` (`DasikLibrary 1.14.0+26.4.1`, Loom `1.20.2`, Gradle `9.9.0`).

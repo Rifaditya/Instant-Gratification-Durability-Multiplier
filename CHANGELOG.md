@@ -67,8 +67,8 @@
 
 ### Added
 - **Power-User `-1` Single-Use Sentinel for Percentage Rules & Configs**: Enabled setting `-1` (or any negative integer) directly in any percentage GameRule (`ig:dm_percent_*` and dynamic modded item percentage rules) or Cloth Config field to immediately activate Single-Use (Glass Mode) for that category or item without toggling a separate boolean rule.
-- **Hierarchical `-1` Cascade Overrides**: Standard cascade priority ensures specific sub-categories or per-item percentages $> 0$ cleanly override parent/global `-1` sentinels (e.g. setting Swords to `200%` retains double durability even if Global/Weapons is set to `-1`), while setting a specific item or category to `-1` forces Single-Use even if parent is $> 0$.
-- **Unified Single-Use Resolution**: Server and client Single-Use checks evaluate additively—Single-Use triggers if either the boolean single-use rule is `true` OR the resolved effective percentage is $\le -1$. Unbreakable God Mode strictly retains ultimate priority over both.
+- **Hierarchical `-1` Cascade Overrides**: Standard cascade priority ensures specific sub-categories or per-item percentages > 0 cleanly override parent/global `-1` sentinels (e.g. setting Swords to `200%` retains double durability even if Global/Weapons is set to `-1`), while setting a specific item or category to `-1` forces Single-Use even if parent is > 0.
+- **Unified Single-Use Resolution**: Server and client Single-Use checks evaluate additively—Single-Use triggers if either the boolean single-use rule is `true` OR the resolved effective percentage is ≤ -1. Unbreakable God Mode strictly retains ultimate priority over both.
 - **Cloth Config Negative Integer Range**: Updated all percentage input fields in Cloth Config to allow minimum values down to `-1` with updated descriptive tooltips (`-1 = Single-Use (Glass Mode), 0 = Inherit, >0 = Percentage`).
 
 ## [1.2.7+26.2] - 2026-08-23
@@ -83,7 +83,7 @@
 
 ### Added
 - **Universal Modded Item Dynamic Discovery**: Upgraded registry freeze item scanning to detect all damageable modded items (`DataComponents.MAX_DAMAGE > 0` with non-minecraft namespaces) directly without reflection, registering individual dynamic GameRules (`ig:percent_<mod>_<item>` and `ig:infinity_<mod>_<item>`).
-- **Individual Per-Item Override Cascade**: Unlocked dedicated per-item override hierarchy taking highest precedence (`Per-Item Override > Sub-tag > Parent Category > Weapons Global > Global > 100%`) when set $> 0$, allowing players to set specific multipliers on any modded item.
+- **Individual Per-Item Override Cascade**: Unlocked dedicated per-item override hierarchy taking highest precedence (`Per-Item Override > Sub-tag > Parent Category > Weapons Global > Global > 100%`) when set > 0, allowing players to set specific multipliers on any modded item.
 - **Delta Map Network Synchronization**: Implemented efficient delta streaming in `DurabilityPayload` that synchronizes only active, non-zero per-item overrides and infinities to multiplayer clients with zero network overhead for default items.
 - **Cloth Config Mod Namespace Grouping**: Reorganized the "Modded Items" config tab into clean collapsible subcategories grouped by mod namespace with formatted titles.
 
